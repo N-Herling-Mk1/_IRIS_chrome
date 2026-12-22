@@ -1,0 +1,9 @@
+# update packages
+*.zip
+# private extension keys / packed builds
+*.pem
+*.crx
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/

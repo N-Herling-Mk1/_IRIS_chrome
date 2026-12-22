@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>IRIS</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <div class="crt"></div>
+  <div id="fx"><canvas id="fxNoise" width="64" height="160"></canvas></div><i id="fxBar"></i>
+
+  <!-- grid: full = [brand | readouts | ctl] / [search]
+             min  = brand / readouts / search / ctl          -->
+  <header id="top">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="" class="logo">
+      <div>
+        <div class="name">IRIS</div>
+        <div id="sub" class="sub">TABS</div>
+      </div>
+    </div>
+
+    <div class="readouts">
+      <div class="ro win"><span class="k">WIN</span><span class="seg" data-ghost="88"><span id="wcount">!!</span></span></div>
+      <div class="ro tabs"><span class="k">TABS</span><span class="seg" data-ghost="888"><span id="count">!!!</span></span></div>
+      <div class="ro clk"><span class="seg cyan" data-ghost="88:88:88"><span id="time">!!:!!:!!</span></span><span id="date" class="k">----</span></div>
+    </div>
+
+    <div id="ctl">
+      <button id="scopeBtn" class="btn" title="Show tabs from this window or all Chrome windows">THIS</button>
+    </div>
+
+    <div id="bar">
+      <input id="q" type="text" spellcheck="false" placeholder="/ search tabs  (Enter = open top hit)">
+    </div>
+  </header>
+
+  <div id="status">BOOT</div>
+  <main id="list"></main>
+
+  <script src="panel.js"></script>
+</body>
+</html>

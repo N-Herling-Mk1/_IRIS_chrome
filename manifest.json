@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "IRIS",
+  "version": "2.1.0",
+  "description": "IRIS - side-panel tab organizer/locator: this window or all windows, ranked search.",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "IRIS",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "sidePanel",
+    "favicon",
+    "storage"
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzvU0Ug308phRFqmDqC8hFDj83kwYyc9+QgA7qKTwf/3PMKjkLGyGVX4Z9gi6bHAfGCM6+iZTOht2uS7Y+LUbzxpLEkyuXCHRWpxI/nazG5Vzsz4vl2sFBi3LoWhO8RHhpcF0HrY0NEZUqcLWoWZZ5ncbnOlMisVMlpL+JBzwlQKeXYrlDTgV96/J4DNBqpJ/1Z/5cPuXkmKeSQTnu2l2xPulTQBD5GzxgCYnfQQfG2FJAFIt6v4uu1rNC5riPybggTaoi+2J7PsB2vtGnX2XzCNCImFdXaJnJpzJ0wEofHTQnYEViAX5mGgr8rBppDbOZLGnQ1V/Kv/N7TFrYB5XUQIDAQAB",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "panel.html"
+      ],
+      "extension_ids": [
+        "hplkjgipckdhnjiijhpnfodhdndjpglm"
+      ]
+    }
+  ]
+}
